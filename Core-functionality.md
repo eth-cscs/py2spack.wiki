@@ -1,4 +1,4 @@
-# Core functionality
+# 2. Core functionality
 
 Below you find a high level workflow or description of what happens when you convert a package with Spack, e.g. after running `py2spack my-package`:
 
