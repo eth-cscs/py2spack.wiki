@@ -1,6 +1,5 @@
 Welcome to the py2spack wiki!
 
-# Overview
 py2spack is a tool for automatically generating Spark package recipes based on existing Python packages, with the ability to handle direct and transitive dependencies and flexible versions.
 Its main goal is to support users and developers in writing custom `package.py` recipes for existing packages (that could be installed via pip) and automate as much of this process as possible. Conversion for pure python packages should generally work out-of-the-box, meaning that the generated Spack package can be installed without further changes, **but it's always recommended to double-check the `package.py` files for errors or open FIXMEs.**
 
@@ -8,7 +7,7 @@ Conversion of python extensions, python bindings for compiled libraries, or any 
 
 In addition to managing the dependencies, py2spack also tries to detect and include metadata like maintainers, licenses, existing package versions and their checksums, extras/variants, etc.
 
-See [[Package Conversion|Package-conversion.md]] for more details on how py2spack handles the conversion of python packages to Spack.
+See [[1-Core-functionality]] on more details on how p2spack and its package conversion works.
 
 ## Supported python build-backends
 - hatchling
@@ -18,7 +17,6 @@ See [[Package Conversion|Package-conversion.md]] for more details on how py2spac
 
 ### In development 
 - scikit-build-core 
-- poetry
 
 # Installation
 
@@ -64,6 +62,26 @@ Options:
 - `--repo-path <path>`: Path to local spack repository, converted packages will be stored here. If none is provided, py2spack will look for the default repo at `$SPACK_ROOT/var/spack/repos/builtin/` Default: `None`
 - `--ignore [pkg1 pkg2 ...]`: List of packages to ignore for conversion
 - `--testing`: Optional flag for testing purposes; adds the prefix 'test-' to the package name when saving it
+
+### Conversion from PyPI
+
+```bash
+py2spack package-name
+```
+
+### Conversion from GitHub
+
+```bash
+py2spack https://github.com/user/package-name
+```
+
+or
+
+```bash
+py2spack user/package-name
+```
+
+> NOTE: dependencies will always be resolved through PyPI, even when converting a package from GitHub
 
 # Running tests
 
