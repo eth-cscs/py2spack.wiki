@@ -1,5 +1,3 @@
-# 1. Home
-
 Welcome to the py2spack wiki!
 
 py2spack is a tool for automatically generating Spark package recipes based on existing Python packages, with the ability to handle direct and transitive dependencies and flexible versions.

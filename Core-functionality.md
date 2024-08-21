@@ -1,5 +1,3 @@
-# 2. Core functionality
-
 Below you find a high level workflow or description of what happens when you convert a package with Spack, e.g. after running `py2spack my-package`:
 
 1. Try to find a local Spack repository (if not specified via cli). This will be used to store converted packages and check for existing ones.
