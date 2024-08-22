@@ -7,7 +7,7 @@ Conversion of python extensions, python bindings for compiled libraries, or any 
 
 In addition to managing the dependencies, py2spack also tries to detect and include metadata like maintainers, licenses, existing package versions and their checksums, extras/variants, etc.
 
-See [[Core-functionality]] on more details on how p2spack and its package conversion works.
+See [[Core functionality]] on more details on how py2spack and its package conversion works.
 
 ## Supported python build-backends
 
