@@ -11,9 +11,10 @@ See [[Core-functionality]] on more details on how p2spack and its package conver
 
 ## Supported python build-backends
 
+Any build-backend specifying its metadata and dependency using the standard pyproject.toml tables/keys, such as:
+
 - hatchling
 - flit/flit-core
-- pdm
 - setuptools >= 61.0.0, with only a `pyproject.toml` file and no `setup.py` or `setup.cfg`
 
 ### In development
