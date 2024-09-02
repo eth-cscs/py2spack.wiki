@@ -17,9 +17,9 @@ Any build-backend specifying its metadata and dependency using the standard pypr
 - flit/flit-core
 - setuptools >= 61.0.0, with only a `pyproject.toml` file and no `setup.py` or `setup.cfg`
 
-### In development
+### Complex/compiled builds:
 
-- scikit-build-core
+- scikit-build-core: py2spack parses potential dependencies and version constraints for non-python dependencies from `CMakeLists.txt` and adds the converted dependencies to the generated package as comments. They are an approximation of the actual dependencies and serve as suggestions for the user to make conversion easier, but manual review is always required.
 
 # Installation
 
